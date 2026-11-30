@@ -1,0 +1,26 @@
+member_id,full_name,email,phone,department,membership_date,status
+1,Aarav Sharma,aarav.sharma@college.edu,9811223344,Computer Science & Engineering,2023-08-15,Active
+2,Ananya Iyer,ananya.iyer@college.edu,9822334455,Information Technology,2023-08-16,Active
+3,Rohan Patel,rohan.patel@college.edu,9833445566,Computer Science & Engineering,2023-08-20,Active
+4,Priya Nair,priya.nair@college.edu,9844556677,Electrical Engineering,2023-09-01,Active
+5,Vikram Malhotra,vikram.m@college.edu,9855667788,Mechanical Engineering,2023-09-05,Active
+6,Sneha Kulkarni,sneha.k@college.edu,9866778899,Mathematics & Computing,2023-09-10,Active
+7,Aditya Verma,aditya.v@college.edu,9877889900,Computer Science & Engineering,2023-09-12,Active
+8,Meera Joshi,meera.joshi@college.edu,9888990011,Physics & Applied Sciences,2023-09-15,Active
+9,Karthik Menon,karthik.m@college.edu,9899001122,Civil Engineering,2023-09-20,Active
+10,Divya Reddy,divya.reddy@college.edu,9812345678,Information Technology,2023-10-01,Active
+11,Arjun Singhania,arjun.s@college.edu,9823456789,Business Administration,2023-10-05,Active
+12,Pooja Hegde,pooja.hegde@college.edu,9834567890,Computer Science & Engineering,2023-10-10,Active
+13,Rahul Deshmukh,rahul.d@college.edu,9845678901,Mechanical Engineering,2023-11-01,Active
+14,Neha Choudhury,neha.c@college.edu,9856789012,Mathematics & Computing,2023-11-05,Active
+15,Siddharth Sen,siddharth.s@college.edu,9867890123,Electrical Engineering,2023-11-12,Active
+16,Tanvi Bhatt,tanvi.bhatt@college.edu,9878901234,Computer Science & Engineering,2023-12-01,Active
+17,Gaurav Kapoor,gaurav.k@college.edu,9889012345,Civil Engineering,2024-01-10,Active
+18,Ishita Saxena,ishita.s@college.edu,9890123456,Physics & Applied Sciences,2024-01-15,Active
+19,Varun Banerjee,varun.b@college.edu,9811122233,Information Technology,2024-02-01,Active
+20,Riya Ghosh,riya.ghosh@college.edu,9822233344,Business Administration,2024-02-10,Active
+21,Dr. Ramesh Gupta,ramesh.gupta@college.edu,9833344455,Computer Science & Engineering,2022-01-15,Active
+22,Dr. Sunita Rao,sunita.rao@college.edu,9844455566,Mathematics & Computing,2022-03-20,Active
+23,Prof. Alok Mathur,alok.mathur@college.edu,9855566677,Electrical Engineering,2022-07-01,Active
+24,Kabir Das,kabir.das@college.edu,9866677788,Mechanical Engineering,2023-01-10,Suspended
+25,Simran Kaur,simran.kaur@college.edu,9877788899,Information Technology,2023-05-18,Inactive

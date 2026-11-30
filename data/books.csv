@@ -1,0 +1,37 @@
+book_id,isbn,title,author,category,publisher,publication_year,total_copies,available_copies
+1,978-0132350884,Clean Code: A Handbook of Agile Software Craftsmanship,Robert C. Martin,Programming,Prentice Hall,2008,8,8
+2,978-0201633610,Design Patterns: Elements of Reusable Object-Oriented Software,"Erich Gamma, Richard Helm",Programming,Addison-Wesley,1994,6,5
+3,978-1491957660,"Fluent Python: Clear, Concise, and Effective Programming",Luciano Ramalho,Programming,O'Reilly Media,2022,5,4
+4,978-0262033848,Introduction to Algorithms (CLRS 3rd Edition),"Thomas H. Cormen, Charles E. Leiserson",Programming,MIT Press,2009,10,10
+5,978-1449355739,Learning Python: Powerful Object-Oriented Programming,Mark Lutz,Programming,O'Reilly Media,2013,7,5
+6,978-0131103627,The C Programming Language (2nd Edition),"Brian W. Kernighan, Dennis M. Ritchie",Programming,Prentice Hall,1988,6,5
+7,978-0133970777,Fundamentals of Database Systems (7th Edition),"Ramez Elmasri, Shamkant B. Navathe",Database,Pearson,2016,8,6
+8,978-0078022159,Database System Concepts (6th Edition),"Abraham Silberschatz, Henry F. Korth",Database,McGraw-Hill,2010,7,7
+9,978-1449373320,Designing Data-Intensive Applications,Martin Kleppmann,Database,O'Reilly Media,2017,9,8
+10,978-1593278274,Practical SQL: A Beginner's Guide to Storytelling with Data,Anthony DeBarros,Database,No Starch Press,2018,5,5
+11,978-1491956830,High Performance MySQL (4th Edition),"Silvia Botros, Jeremy Tinley",Database,O'Reilly Media,2021,4,4
+12,978-0073383095,Discrete Mathematics and Its Applications,Kenneth H. Rosen,Mathematics,McGraw-Hill,2012,9,7
+13,978-0980232714,Linear Algebra and Its Applications,Gilbert Strang,Mathematics,Wellesley-Cambridge,2016,6,5
+14,978-0471433323,Advanced Engineering Mathematics,Erwin Kreyszig,Mathematics,John Wiley & Sons,2011,8,7
+15,978-0387953854,Introductory Combinatorics,Richard A. Brualdi,Mathematics,Springer,2004,4,4
+16,978-0134437774,Probability and Statistics for Engineers & Scientists,Ronald E. Walpole,Mathematics,Pearson,2017,7,5
+17,978-0134092508,University Physics with Modern Physics,"Hugh D. Young, Roger A. Freedman",Science,Pearson,2019,8,7
+18,978-1464126147,Molecular Biology of the Cell,"Bruce Alberts, Alexander Johnson",Science,Garland Science,2015,5,4
+19,978-0199204632,"Physical Chemistry: Thermodynamics, Structure, and Change","Peter Atkins, Julio de Paula",Science,Oxford University Press,2014,6,6
+20,978-0470879528,Principles of Neural Science,"Eric R. Kandel, James H. Schwartz",Science,McGraw-Hill,2013,4,3
+21,978-0133594140,Computer Networks (5th Edition),"Andrew S. Tanenbaum, David J. Wetherall",Technology,Pearson,2010,7,7
+22,978-0132126953,Operating Systems: Internals and Design Principles,William Stallings,Technology,Prentice Hall,2014,6,5
+23,978-0128114070,Computer Architecture: A Quantitative Approach,"John L. Hennessy, David A. Patterson",Technology,Morgan Kaufmann,2017,5,5
+24,978-0262035613,Deep Learning (Adaptive Computation and Machine Learning),"Ian Goodfellow, Yoshua Bengio",Technology,MIT Press,2016,8,7
+25,978-1492032649,"Hands-On Machine Learning with Scikit-Learn, Keras, & TensorFlow",Aurélien Géron,Technology,O'Reilly Media,2022,9,9
+26,978-0062316097,Sapiens: A Brief History of Humankind,Yuval Noah Harari,History,Harper,2015,6,5
+27,978-0393317558,"Guns, Germs, and Steel: The Fates of Human Societies",Jared Diamond,History,W. W. Norton,1999,5,3
+28,978-0143127741,The Silk Roads: A New History of the World,Peter Frankopan,History,Vintage,2016,4,4
+29,978-0679767640,A History of the Modern World,"R. R. Palmer, Joel Colton",History,Knopf,2002,5,5
+30,978-0451524935,1984 (Centennial Edition),George Orwell,Fiction,Signet Classic,1950,7,7
+31,978-0060935467,To Kill a Mockingbird,Harper Lee,Fiction,Harper Perennial,1960,6,6
+32,978-0743273565,The Great Gatsby,F. Scott Fitzgerald,Fiction,Scribner,1925,6,5
+33,978-0547928227,The Hobbit,J.R.R. Tolkien,Fiction,Mariner Books,1937,5,5
+34,978-0143115266,"Thinking, Fast and Slow",Daniel Kahneman,Economics,"Farrar, Straus and Giroux",2011,6,6
+35,978-0679772897,The Wealth of Nations,Adam Smith,Economics,Modern Library,1994,4,3
+36,978-0321278654,Extreme Programming Explained: Embrace Change,Kent Beck,Engineering,Addison-Wesley,2004,5,2

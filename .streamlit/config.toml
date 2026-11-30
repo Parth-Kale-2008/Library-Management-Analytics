@@ -1,0 +1,13 @@
+[client]
+showSidebarNavigation = false
+
+[theme]
+primaryColor = "#477F7A"
+backgroundColor = "#F6F1E9"
+secondaryBackgroundColor = "#E9DED0"
+textColor = "#292D2C"
+font = "sans serif"
+
+[server]
+headless = true
+enableXsrfProtection = true

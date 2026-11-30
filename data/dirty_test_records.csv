@@ -1,0 +1,6 @@
+book_id,isbn,title,author,category,publisher,publication_year,total_copies,available_copies
+901,INVALID_ISBN_123,Dirty Record 1 - Bad ISBN,John Doe,Programming,Test Press,2021,5,5
+902,978-0132350884,Dirty Record 2 - Duplicate ISBN,Duplicate Author,Programming,Test Press,2020,3,3
+903,978-9999999991,Dirty Record 3 - Negative Copies,Error Maker,Science,Void Press,2019,-4,-4
+904,978-9999999992,Dirty Record 4 - Future Year,Time Traveler,Technology,Future Books,2999,5,5
+905,978-9999999993,,Missing Title,Fiction,Ghost Press,2018,2,2

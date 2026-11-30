@@ -1,0 +1,19 @@
+{
+  "name": "library-management-analytics-system",
+  "version": "2.0.0",
+  "description": "Library Management Analytics System built with Python and Streamlit",
+  "scripts": {
+    "start": "streamlit run app.py",
+    "dev": "streamlit run app.py",
+    "setup": "python database/setup_db.py --reset",
+    "test": "python test_system.py"
+  },
+  "keywords": [
+    "streamlit",
+    "python",
+    "analytics",
+    "library-management"
+  ],
+  "author": "Apex Institute",
+  "license": "MIT"
+}
