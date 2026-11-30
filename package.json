@@ -6,7 +6,7 @@
     "start": "streamlit run app.py",
     "dev": "streamlit run app.py",
     "setup": "python database/setup_db.py --reset",
-    "test": "python test_system.py"
+    "test": "python3 test_system.py"
   },
   "keywords": [
     "streamlit",
